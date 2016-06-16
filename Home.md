@@ -1,1 +1,3 @@
-Welcome to the dindexer wiki!
+## Hacking on dindexer
+[[Setting up a development environment]]  
+[[Reusable code]]
