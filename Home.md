@@ -4,5 +4,5 @@ This project is the implementation of the core functionalities of dindexer. It c
 
 ## Hacking on dindexer
 [[Setting up a development environment]]  
-[[Code structure]]  
+[[Program structure]]  
 [[Reusable code]]
