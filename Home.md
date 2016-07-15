@@ -6,3 +6,6 @@ This project is the implementation of the core functionalities of dindexer. It c
 [[Setting up a development environment]]  
 [[Program structure]]  
 [[Reusable code]]
+
+##Tools
+[[flat_git]]
